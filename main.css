@@ -1,0 +1,136 @@
+:root {
+  --accent: #FF6B4C;
+  --deep: #14224F;
+  --border: #e5e5e5;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fafafa;
+  color: var(--deep);
+}
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 20px;
+}
+.logo.small {
+  font-size: 16px;
+}
+.accent {
+  color: var(--accent);
+}
+.lang {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+.page {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  width: 340px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.offer {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+
+.roles {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.role {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: #f9f9f9;
+  font-weight: 600;
+  cursor: pointer;
+}
+.role.active {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+.password-wrap {
+  position: relative;
+}
+.eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #999;
+}
+
+.qr {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  margin: 4px 0;
+}
+
+.submit {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
